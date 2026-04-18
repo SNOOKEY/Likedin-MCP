@@ -1,0 +1,89 @@
+{
+  "identity": {
+    "fullName": "Your Name",
+    "role": "Founder and Product Engineer",
+    "startupName": "Your Startup",
+    "startupTagline": "A one-line description of what your startup does.",
+    "startupStage": "Bootstrapped / pre-seed",
+    "location": "Bengaluru, India",
+    "websiteUrl": "https://your-startup.example",
+    "organizationUrn": "urn:li:organization:123456789",
+    "defaultPostingTarget": "member"
+  },
+  "positioning": {
+    "mission": "Why this startup exists and what problem you care about.",
+    "investorNarrative": [
+      "Why this market matters now",
+      "What unique insight you have",
+      "How you are learning faster than incumbents"
+    ],
+    "recruiterNarrative": [
+      "You ship quickly from idea to product",
+      "You combine engineering with product thinking",
+      "You can communicate clearly with customers and teams"
+    ],
+    "proofPoints": [
+      "Built and shipped the first usable MVP in weeks",
+      "Interviewed users continuously to refine the roadmap",
+      "Designed the product, engineering stack, and go-to-market loop yourself"
+    ],
+    "skillsToHighlight": [
+      "TypeScript",
+      "MCP servers",
+      "AI product design",
+      "rapid prototyping",
+      "customer discovery"
+    ]
+  },
+  "voice": {
+    "tone": ["clear", "credible", "builder-first", "curious", "specific"],
+    "avoid": ["broetry", "fake metrics", "engagement bait", "empty hustle language"],
+    "ctaStyle": "Invite thoughtful conversation, recruiter outreach, product feedback, or investor intros."
+  },
+  "contentPillars": [
+    {
+      "slug": "build-in-public",
+      "title": "Build In Public",
+      "audiences": ["mixed", "investors", "recruiters"],
+      "angles": [
+        "what you shipped this week",
+        "the hardest product decision you made recently",
+        "what changed after a real customer conversation"
+      ],
+      "defaultHashtags": ["#buildinpublic", "#startups", "#founderjourney", "#product"]
+    },
+    {
+      "slug": "founder-lessons",
+      "title": "Founder Lessons",
+      "audiences": ["mixed", "investors"],
+      "angles": [
+        "what building your startup taught you about distribution",
+        "an assumption you changed after talking to users",
+        "how you are deciding what not to build"
+      ],
+      "defaultHashtags": ["#founders", "#startups", "#productstrategy", "#execution"]
+    },
+    {
+      "slug": "career-signal",
+      "title": "Career Signal",
+      "audiences": ["recruiters", "mixed"],
+      "angles": [
+        "how startup work sharpened your engineering judgment",
+        "the technical decisions you made under ambiguity",
+        "how you balance shipping speed with quality"
+      ],
+      "defaultHashtags": ["#opentowork", "#softwareengineer", "#productengineering", "#ai"]
+    },
+    {
+      "slug": "market-insight",
+      "title": "Market Insight",
+      "audiences": ["investors", "mixed"],
+      "angles": [
+        "what customer behavior signals a bigger opportunity",
+        "why now is the right time for your category",
+        "what your early traction is teaching you about demand"
+      ],
+      "defaultHashtags": ["#venture", "#startups", "#marketinsights", "#saas"]
+    }
+  ]
+}
